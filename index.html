@@ -85,6 +85,13 @@ section{padding:120px 0}
 .up-list div{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
 .up-list em{font-style:normal;color:var(--muted);font-size:12px;letter-spacing:.1em}
 
+.next-head{border-top:1px solid var(--line);margin-top:96px;padding-top:56px;margin-bottom:44px;display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:end}
+.next-head h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.next-head h3 span{display:block;font-family:var(--kr);font-size:14px;color:var(--muted);margin-top:6px}
+.next-head p{color:var(--muted);font-size:14px}
+.next-grid .tag{background:var(--ink);color:var(--cream)}
+@media(max-width:900px){.next-head{grid-template-columns:1fr;gap:8px}}
+
 /* instagram */
 .insta{background:var(--sand)}
 .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:960px;margin:0 auto}
@@ -223,14 +230,51 @@ footer{background:var(--ink);color:#cfc6bb;padding:72px 0 40px;font-size:13px}
       </article>
     </div>
 
-    <div class="upcoming">
+    <div class="next-head">
       <h3>Next in line<span>순차 출시 예정 라인업</span></h3>
-      <div class="up-list">
-        <div>아이크림 <em>EYE CREAM</em></div>
-        <div>바디로션 <em>BODY LOTION</em></div>
-        <div>향수 <em>PERFUME</em></div>
-        <div>실내용 방향제 <em>ROOM FRAGRANCE</em></div>
-      </div>
+      <p>첫 컬렉션에 이어 스킨케어·바디·향수·홈 프래그런스 라인을 순차적으로 선보입니다.</p>
+    </div>
+
+    <div class="grid next-grid">
+      <article class="card" data-c="skin">
+        <div class="ph"><img src="images/eyecream.jpg" alt="LASÉOVE 아이크림 30mL" style="object-position:30% 50%"><span class="tag">Next launch</span></div>
+        <div class="cat">Skin care</div>
+        <h3>Eye Cream <span class="kr">아이크림</span></h3>
+        <p class="desc">얇고 예민한 눈가를 위한 고보습 크림. 부드럽게 밀착되어 촉촉함을 지켜줍니다.</p>
+        <div class="row"><span class="price">₩38,000<small>30mL</small></span><a class="notify" href="https://www.instagram.com/laseove/" target="_blank" rel="noopener">출시 알림</a></div>
+      </article>
+
+      <article class="card" data-c="hair">
+        <div class="ph"><img src="images/bodylotion.jpg" alt="LASÉOVE 바디로션 500mL" style="object-position:35% 50%"><span class="tag">Next launch</span></div>
+        <div class="cat">Body care</div>
+        <h3>Body Lotion <span class="kr">바디로션</span></h3>
+        <p class="desc">샤워 후 온몸에 가볍게 펴 바르는 데일리 바디로션. 산뜻한 마무리와 은은한 잔향.</p>
+        <div class="row"><span class="price">₩29,000<small>500mL</small></span><a class="notify" href="https://www.instagram.com/laseove/" target="_blank" rel="noopener">출시 알림</a></div>
+      </article>
+
+      <article class="card" data-c="home">
+        <div class="ph"><img src="images/perfume.jpg" alt="LASÉOVE 오 드 퍼퓸 50mL" style="object-position:32% 50%"><span class="tag">Next launch</span></div>
+        <div class="cat">Fragrance</div>
+        <h3>Eau de Parfum <span class="kr">향수</span></h3>
+        <p class="desc">라세오브의 시그니처 향을 담은 오 드 퍼퓸. 피부 위에 고요하게 머무는 잔향.</p>
+        <div class="row"><span class="price">₩68,000<small>50mL</small></span><a class="notify" href="https://www.instagram.com/laseove/" target="_blank" rel="noopener">출시 알림</a></div>
+      </article>
+
+      <article class="card" data-c="home">
+        <div class="ph"><img src="images/roomspray.jpg" alt="LASÉOVE 룸 스프레이 200mL" style="object-position:35% 50%"><span class="tag">Next launch</span></div>
+        <div class="cat">Home fragrance</div>
+        <h3>Room Spray <span class="kr">실내용 방향제</span></h3>
+        <p class="desc">공간과 패브릭에 가볍게 뿌리는 룸 스프레이. 머무는 곳마다 라세오브의 향을.</p>
+        <div class="row"><span class="price">₩32,000<small>200mL</small></span><a class="notify" href="https://www.instagram.com/laseove/" target="_blank" rel="noopener">출시 알림</a></div>
+      </article>
+
+      <article class="card" data-c="home">
+        <div class="ph"><img src="images/aromastone.jpg" alt="LASÉOVE 아로마 스톤 200g" style="object-position:32% 50%"><span class="tag">Next launch</span></div>
+        <div class="cat">Home fragrance</div>
+        <h3>Aroma Stone <span class="kr">방향제</span></h3>
+        <p class="desc">향을 머금은 스톤이 작은 공간을 은은하게 채우는 실내용 방향제.</p>
+        <div class="row"><span class="price">₩35,000<small>200g</small></span><a class="notify" href="https://www.instagram.com/laseove/" target="_blank" rel="noopener">출시 알림</a></div>
+      </article>
     </div>
   </div>
 </section>
